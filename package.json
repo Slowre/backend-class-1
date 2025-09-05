@@ -1,0 +1,23 @@
+{
+  "name": "backend-class-1",
+  "version": "1.0.0",
+  "description": "This is a example",
+  "homepage": "https://github.com/Slowre/backend-class-1#readme",
+  "bugs": {
+    "url": "https://github.com/Slowre/backend-class-1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Slowre/backend-class-1.git"
+  },
+  "license": "ISC",
+  "author": "Slowre",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
